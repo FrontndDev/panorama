@@ -1,0 +1,1 @@
+export { FloorsSelectionPageClient } from './view'

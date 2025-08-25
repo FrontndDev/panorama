@@ -1,0 +1,5 @@
+.kube
+**/*.log
+.cache
+.next/cache
+.gitlab-ci.yml

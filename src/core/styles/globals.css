@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@import './fonts.css';
+
+@theme {
+    --breakpoint-fullscreen: 1820px;
+    --breakpoint-desktop: 1200px;
+    --breakpoint-desktop-small: 920px;
+    --breakpoint-tablet: 830px;
+    --breakpoint-tablet-small: 768px;
+    --breakpoint-mobile: 480px;
+    --breakpoint-small-mobile: 420px;
+
+    --color-primary: var(--primary);
+    --color-primary-light: var(--primary-light);
+    --color-primary-dark: var(--primary-dark);
+    --color-secondary: var(--secondary);
+    --color-secondary-light: var(--secondary-light);
+    --color-secondary-dark: var(--secondary-dark);
+    --color-gray-100: var(--gray-100);
+    --color-gray-200: var(--gray-200);
+    --color-gray-300: var(--gray-300);
+    --color-gray-400: var(--gray-400);
+    --color-gray-500: var(--gray-500);
+    --color-gray-600: var(--gray-600);
+    --color-gray-700: var(--gray-700);
+    --color-gray-800: var(--gray-800);
+    --color-gray-900: var(--gray-900);
+}
+
+@layer utilities {
+    .bg-dark-gradient {
+        background: linear-gradient(180deg, rgba(0, 0, 0, 0) 57.69%, #000000 100%);
+    }
+}
+
+@layer base {
+    :root {
+        --fullscreen: 1820px;
+        --desktop: 1200px;
+        --desktop-small: 920px;
+        --tablet: 830px;
+        --tablet-small: 768px;
+        --mobile: 480px;
+        --small-mobile: 420px;
+
+        --primary: #1F3D35;
+        --primary-light: #1B6954;
+        --primary-dark: #3A3A3A;
+        --secondary: #DDD4C6;
+        --secondary-light: #F8F2F0;
+        --secondary-dark: #C5BAA9;
+        --gray-100: #F8F9FA;
+        --gray-200: #E9ECEF;
+        --gray-300: #DEE2E6;
+        --gray-400: #CED4DA;
+        --gray-500: #ADB5BD;
+        --gray-600: #6C757D;
+        --gray-700: #495057;
+        --gray-800: #343A40;
+        --gray-900: #212529;
+    }
+}
+
+body {
+    height: 100dvh;
+    font-family: "Mulish", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 1.25;
+    color: var(--color-white);
+    text-transform: uppercase;
+}

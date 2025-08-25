@@ -1,0 +1,1 @@
+export { FloorDetailPageClient } from './view'
